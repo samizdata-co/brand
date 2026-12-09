@@ -60,9 +60,20 @@
       "featured": true
     },
     {
+      "name": "OpenLobbying",
+      "position": "Executive Director",
+      "url": "https://openlobbying.org/",
+      "location": "London, UK",
+      "startDate": "2025-12-01",
+      "endDate": "",
+      "summary": "I launched and run OpenLobbying, a project consolidating messy UK lobbying data into a clean, searchable database. This includes writing crawlers for dozens of sources, LLM-assisted extraction, entity resolution, and building the web UI.",
+      "featured": true
+    },
+    {
       "name": "Global Witness",
       "position": "Senior Data Investigator",
       "url": "https://globalwitness.org/",
+      "location": "London, UK",
       "startDate": "2024-01-01",
       "endDate": "2025-11-27",
       "summary": "With colleagues in the Fossil Fuels Campaign, I worked on long-term investigations on the leading issues related to climate change. I supported some of Global Witness’s biggest outputs, including the annual Land and Environmental Defenders report and the AI-assisted classification of fossil fuel lobbyists at COP29.",
@@ -74,8 +85,9 @@
     },
     {
       "name": "City, University of London",
-      "position": "Lecturer",
+      "position": "Visiting Lecturer",
       "url": "https://www.city.ac.uk/",
+      "location": "London, UK",
       "startDate": "2021-10-01",
       "endDate": "2025-03-31",
       "summary": "I taught a data journalism basics class to postgraduate students. The course was a hands-on introduction to data collection, analysis, visualisation and communication.",
@@ -89,6 +101,7 @@
       "name": "BBC News",
       "position": "Data Journalist",
       "url": "https://bbc.co.uk/",
+      "location": "London, UK",
       "startDate": "2022-10-01",
       "endDate": "2024-01-01",
       "summary": "I worked on the Money, Work & Tech desk at BBC News, where I covered everything finance-related, from breaking news on budget days to longer-term investigations into business insolvency rates. Most of my stories involved collaborating with reporters across the newsroom, but I also worked on solo projects, some of which were heavily featured on the website, as well as TV and radio programmes. I have also built and maintained an R library to easily and reliably produce charts for online and broadcast, while also working on interactive data visualisation.",
@@ -102,6 +115,7 @@
       "name": "New Statesman",
       "position": "Data Projects Editor",
       "url": "https://www.newstatesman.com/author/nicu-calcea",
+      "location": "London, UK",
       "startDate": "2021-07-01",
       "endDate": "2022-09-01",
       "summary": "While at the New Statesman, my team’s remit expanded to include around 20 B2B and luxury titles in the New Statesman’s portfolio. Shortly after, I was promoted to Data Projects Editor, leading a small team of dataviz developers and overseeing the production of award-winning data-led visual projects. To improve coverage on the B2B websites, I created ‘autograph’, a semi-automated workflow that accessed a proprietary corporate database, wrote draft articles covering topics such as job trends, M&A deals and trends in corporate filings, created charts for them, and uploaded them to the CMS for review. For a few months, I filled in as head of the 15+ data journalism team at the New Statesman and GlobalData.",
@@ -116,6 +130,7 @@
       "name": "New Statesman",
       "position": "Data Journalist",
       "url": "https://www.newstatesman.com/author/nicu-calcea",
+      "location": "London, UK",
       "startDate": "2020-04-01",
       "endDate": "2021-07-01",
       "summary": "I wrote stories about British politics, urbanism, renewable energy, foreign direct investment, media, technology and many other topics for the New Statesman and its sister publications. I worked with other reporters (data and non-data) and developers to create high-impact stories that were picked up by other media organisations. My last big project became the second most-read article on the website in the 12 months up to July 2021.",
@@ -128,8 +143,9 @@
     },
     {
       "name": "Zoopla",
-      "position": "Data Journalist",
+      "position": "Data Journalist (Contract)",
       "url": "https://www.zoopla.co.uk/",
+      "location": "London, UK",
       "startDate": "2020-01-01",
       "endDate": "2020-04-01",
       "summary": "Created data-led content for the internal and external communication of one of the UK’s biggest property brands.",
@@ -139,9 +155,10 @@
       "name": "infogr8",
       "position": "Data Strategist",
       "url": "https://infogr8.com/",
+      "location": "London, UK",
       "startDate": "2019-06-01",
       "endDate": "2019-12-01",
-      "summary": "Developed a marketing strategy for one of London’s top eye clinics, delegated tasks to members of the marketing team.",
+      "summary": "Research, data analysis and visualisation, copywriting for companies such as Spotify, Mars and World Gold Council.",
       "featured": true
     },
     {
@@ -158,20 +175,22 @@
       "url": "https://raadhuus-kafeen.dk/",
       "startDate": "2017-11-01",
       "endDate": "2018-07-01",
-      "summary": "Helped launch in-house new media startup KOMETA and produced video news content for social media channels. Managed campaigns for the European Union, SEED Grant, Wine of Moldova, Sandra and other clients."
+      "summary": "Washed dishes."
     },
     {
       "name": "Granat",
-      "position": "Social Media Manager",
+      "position": "Social Media Manager / Copywriter",
       "url": "http://granat.aaha.io/",
-      "startDate": "2016-11-01",
-      "endDate": "2017-07-01",
+      "location": "Chișinău, MD",
+      "startDate": "2016-11-30",
+      "endDate": "2017-06-29",
       "summary": "Helped launch in-house new media startup KOMETA and produced video news content for social media channels. Managed campaigns for the European Union, SEED Grant, Wine of Moldova, Sandra and other clients."
     },
     {
       "name": "Moldova.org",
-      "position": "Reporter",
+      "position": "News Reporter",
       "url": "https://www.moldova.org/author/nicu/",
+      "location": "Chișinău, MD",
       "startDate": "2014-06-01",
       "endDate": "2016-10-01",
       "summary": "Reported on current events & socio-political issues, interviewed regional thought leaders and helped grow the newsroom.",
@@ -205,8 +224,9 @@
     },
     {
       "name": "Privesc.Eu",
-      "position": "Co-founder",
+      "position": "Cameraman & Co-founder",
       "url": "https://www.privesc.eu/",
+      "location": "Chișinău, MD",
       "startDate": "2010-07-01",
       "endDate": "2012-03-01",
       "summary": "Co-founded one of the most successful media startups in Moldova. Broadcasted thousands of hours of video, interviewed top political and entertainment figures and facilitated partnerships."
@@ -274,7 +294,8 @@
     {
       "institution": "City, University of London",
       "url": "https://www.city.ac.uk/",
-      "area": "Journalism",
+      "location": "London, UK",
+      "area": "Business and Financial Journalism",
       "studyType": "Joint Master's",
       "startDate": "2018-09-01",
       "endDate": "2019-07-01",
@@ -285,7 +306,8 @@
     {
       "institution": "Aarhus University",
       "url": "https://international.au.dk/",
-      "area": "Journalism",
+      "location": "Aarhus, DK",
+      "area": "Journalism, Media and Globalisation",
       "studyType": "Joint Master's",
       "startDate": "2017-09-01",
       "endDate": "2018-07-01",
@@ -296,7 +318,8 @@
     {
       "institution": "Moldova State University",
       "url": "https://usm.md/",
-      "area": "Philosophy",
+      "location": "Chișinău, MD",
+      "area": "Contemporary Philosophies",
       "studyType": "Master's",
       "startDate": "2015-09-01",
       "endDate": "2017-07-01",
@@ -307,8 +330,9 @@
     {
       "institution": "Moldova State University",
       "url": "https://usm.md/",
+      "location": "Chișinău, MD",
       "area": "Philosophy",
-      "studyType": "Bachelor",
+      "studyType": "Bachelor's",
       "startDate": "2012-09-01",
       "endDate": "2015-07-01",
       "score": "",
@@ -340,7 +364,38 @@
       "summary": " Without looking it up, would you know if the \"Clean Resource Innovation Network\" is an oil and gas lobbying organisation? Lobbyists often hide under unintuitive or misleading affiliations that obscure their origins. The work of uncovering their identities can be time-consuming and challenging."
     }
   ],
-  "certificates": [],
+  "certificates": [
+    {
+      "name": "AI Agents Fundamentals",
+      "issuer": "Hugging Face",
+      "url": "https://huggingface.co/learn/agents-course"
+    },
+    {
+      "name": "Advanced Google Analytics",
+      "issuer": "Google",
+      "url": "https://drive.google.com/file/d/1s3ooqZ0etBd5tmOaN1nVzqOfJ27iXvgE/view?usp=sharing"
+    },
+    {
+      "name": "Intermediate R",
+      "issuer": "DataCamp",
+      "url": "https://www.datacamp.com/statement-of-accomplishment/course/ba2924ea8fb7796d3132c066ae22ffb47c8c867e"
+    },
+    {
+      "name": "JavaScript Algorithms and Data Structures",
+      "issuer": "freeCodeCamp",
+      "url": "https://www.freecodecamp.org/certification/nicucalcea/javascript-algorithms-and-data-structures"
+    },
+    {
+      "name": "Bloomberg Market Concepts",
+      "issuer": "Bloomberg",
+      "url": "https://drive.google.com/file/d/10QqyUyHNn1nCkc10_-6bYsa6EP-iqAqZ/view"
+    },
+    {
+      "name": "Journey: Journalism Bootcamp",
+      "issuer": "Bakala Foundation",
+      "url": "https://www.bakalafoundation.org/en/programy/journey/"
+    }
+  ],
   "publications": [
     {
       "name": "UK PR firms increased fossil fuels lobbying since Paris Agreement",

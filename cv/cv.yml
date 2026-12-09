@@ -1,0 +1,292 @@
+# What the CV shows and how it reads in each language.
+#
+# Facts (roles, dates, positions, summaries, education, certificates,
+# languages) come from ../data/cv.json. This file only picks entries, adds
+# links and italics to their summaries, and holds the Romanian text.
+#
+# Links map a phrase in the summary to a URL. A value that isn't a URL is a
+# publisher name from cv.json's publications and links to that publisher's
+# bylines on nicu.md. Each phrase is linked once; the build fails if a
+# phrase no longer appears in the text, so edits to cv.json can't silently
+# drop a link.
+#
+# When you change a summary in cv.json, update its `ro` block here too.
+
+contact:
+  phones: ["+44 7784 751562", "+373 699 93 781"]
+  web: https://nicu.md/
+  email: mail@nicu.md
+
+en:
+  location: London, UK & Chișinău, MD
+  tagline: >-
+    Investigative data journalist focusing on corruption, lobbying, climate
+    and AI. Winner of the “Most Creative Use of Data Journalism” award.
+  italic: [BBC News, New Statesman, KOMETA]
+  labels:
+    experience: Experience
+    education: Education
+    bylines: Bylines in
+    projects: Projects
+    skills: Technical skills
+    certificates: Certificates
+    languages: Languages
+    present: Present
+    months: [January, February, March, April, May, June, July, August,
+      September, October, November, December]
+
+ro:
+  location: Londra și Chișinău
+  tagline: >-
+    Jurnalist de investigații de date: corupție, lobby, climă și inteligență
+    artificială. Laureat al premiului „Most Creative Use of Data Journalism”.
+  italic: [BBC News, New Statesman, KOMETA]
+  labels:
+    experience: Experiență profesională
+    education: Studii
+    bylines: Am publicat în
+    projects: Proiecte
+    skills: Competențe tehnice
+    certificates: Certificate
+    languages: Limbi
+    present: Prezent
+    months: [ianuarie, februarie, martie, aprilie, mai, iunie, iulie, august,
+      septembrie, octombrie, noiembrie, decembrie]
+  places:
+    London, UK: Londra
+    London, UK / Chișinău, MD: Londra și Chișinău
+    Chișinău, MD: Chișinău
+    Aarhus, DK: Aarhus
+  languages:
+    English: engleză
+    Romanian: română
+    Russian: rusă
+    French: franceză
+  fluency:
+    Native: nativ
+    Fluent: avansat
+    Intermediate: intermediar
+
+# Roles in the order shown. `start` picks between roles at the same employer.
+work:
+  - name: SAMIZDATA
+    links:
+      small consultancy: https://samizdata.co/
+    ro:
+      summary: >-
+        Conduc o mică firmă de consultanță care lucrează cu organizații media
+        și nonprofit la cercetări și investigații bazate pe date.
+      links:
+        mică firmă de consultanță: https://samizdata.co/
+
+  - name: OpenLobbying
+    links:
+      clean, searchable database: https://openlobbying.org/
+    ro:
+      position: Director executiv
+      summary: >-
+        Am lansat și conduc OpenLobbying, un proiect care adună datele
+        dezordonate despre lobby din Regatul Unit într-o bază de date curată,
+        în care se pot face căutări. Munca include scrierea de crawlere pentru
+        zeci de surse, extragerea datelor cu ajutorul modelelor lingvistice
+        mari, rezolvarea entităților și dezvoltarea interfeței web.
+      links:
+        bază de date curată: https://openlobbying.org/
+
+  - name: Global Witness
+    links:
+      long-term investigations: Global Witness
+      Land and Environmental Defenders report: https://globalwitness.org/en/campaigns/land-and-environmental-defenders/missing-voices/
+      AI-assisted classification of fossil fuel lobbyists at COP29: https://globalwitness.org/en/press-releases/fossil-fuel-lobbyists-eclipse-delegations-from-most-climate-vulnerable-nations-at-cop29-climate-talks/
+    ro:
+      position: Investigator senior de date
+      summary: >-
+        Împreună cu colegii din campania privind combustibilii fosili, am
+        lucrat la investigații de durată pe cele mai importante subiecte
+        legate de schimbările climatice. Am contribuit la unele dintre cele
+        mai mari proiecte ale Global Witness, inclusiv raportul anual despre
+        apărătorii pământului și ai mediului și clasificarea, cu ajutorul
+        inteligenței artificiale, a lobbyiștilor din industria combustibililor
+        fosili prezenți la COP29.
+      links:
+        investigații de durată: Global Witness
+        raportul anual despre apărătorii pământului și ai mediului: https://globalwitness.org/en/campaigns/land-and-environmental-defenders/missing-voices/
+        lobbyiștilor din industria combustibililor fosili prezenți la COP29: https://globalwitness.org/en/press-releases/fossil-fuel-lobbyists-eclipse-delegations-from-most-climate-vulnerable-nations-at-cop29-climate-talks/
+
+  - name: City, University of London
+    ro:
+      position: Lector asociat
+      summary: >-
+        Am predat un curs introductiv de jurnalism de date studenților de la
+        masterat. Cursul era o introducere practică în colectarea, analiza,
+        vizualizarea și comunicarea datelor.
+
+  - name: BBC News
+    links:
+      my stories: BBC News
+    ro:
+      position: Jurnalist de date
+      summary: >-
+        Am lucrat în departamentul Money, Work & Tech al BBC News, unde am
+        acoperit tot ce ține de finanțe, de la știrile de ultimă oră din
+        zilele în care se prezintă bugetul până la investigații de durată
+        despre insolvența firmelor. Majoritatea articolelor mele au fost
+        scrise împreună cu reporteri din toată redacția, dar am lucrat și la
+        proiecte proprii, unele promovate intens pe site, la televiziune și la
+        radio. Am creat și am întreținut o bibliotecă R care produce ușor și
+        sigur grafice pentru online și televiziune și am lucrat la vizualizări
+        interactive de date.
+      links:
+        articolelor mele: BBC News
+
+  - name: New Statesman
+    start: "2021-07"
+    title: New Statesman & GlobalData Media
+    ro:
+      position: Editor de proiecte de date
+      summary: >-
+        La New Statesman, aria de responsabilitate a echipei mele s-a extins
+        la aproximativ 20 de publicații B2B și de lux din portofoliul New
+        Statesman. La scurt timp, am fost promovat editor de proiecte de date,
+        conducând o mică echipă de dezvoltatori de vizualizări și coordonând
+        proiecte vizuale premiate, bazate pe date. Pentru a îmbunătăți
+        acoperirea site-urilor B2B, am creat „autograph”, un flux de lucru
+        semiautomat care accesa o bază de date corporativă, scria ciorne de
+        articole despre piața muncii, fuziuni și achiziții sau tendințe din
+        raportările companiilor, crea grafice pentru ele și le încărca în CMS
+        pentru revizuire. Timp de câteva luni, am condus interimar echipa de
+        peste 15 jurnaliști de date de la New Statesman și GlobalData.
+
+  - name: New Statesman
+    start: "2020-04"
+    links:
+      British politics: New Statesman
+      urbanism: City Monitor / CityMetric
+      renewable energy: Energy Monitor
+      foreign direct investment: Investment Monitor
+      media: Press Gazette
+    ro:
+      position: Jurnalist de date
+      summary: >-
+        Am scris despre politica britanică, urbanism, energie regenerabilă,
+        investiții străine directe, media, tehnologie și multe alte subiecte
+        pentru New Statesman și publicațiile sale surori. Am lucrat cu alți
+        reporteri (de date și nu numai) și cu dezvoltatori la articole cu
+        impact mare, preluate de alte organizații media. Ultimul meu proiect
+        important a devenit al doilea cel mai citit articol de pe site în cele
+        12 luni de până în iulie 2021.
+      links:
+        politica britanică: New Statesman
+        urbanism: City Monitor / CityMetric
+        energie regenerabilă: Energy Monitor
+        investiții străine directe: Investment Monitor
+        media: Press Gazette
+
+  - name: Zoopla
+    links:
+      data-led content: Zoopla
+    ro:
+      position: Jurnalist de date (contract)
+      summary: >-
+        Am creat conținut bazat pe date pentru comunicarea internă și externă
+        a uneia dintre cele mai mari companii imobiliare din Regatul Unit.
+      links:
+        conținut bazat pe date: Zoopla
+
+  - name: infogr8
+    ro:
+      position: Strateg de date
+      summary: >-
+        Cercetare, analiză și vizualizare de date și copywriting pentru
+        companii precum Spotify, Mars și World Gold Council.
+
+  - name: Granat
+    ro:
+      summary: >-
+        Am contribuit la lansarea KOMETA, un startup media intern, și am
+        produs știri video pentru rețelele sociale. Am gestionat campanii
+        pentru Uniunea Europeană, SEED Grant, Wine of Moldova, Sandra și alți
+        clienți.
+
+  - name: Moldova.org
+    ro:
+      position: Reporter
+      summary: >-
+        Am scris despre evenimente curente și subiecte social-politice, am
+        intervievat lideri de opinie din regiune și am contribuit la
+        dezvoltarea redacției.
+
+  - name: Privesc.Eu
+    ro:
+      position: Operator video și cofondator
+      summary: >-
+        Am cofondat unul dintre cele mai de succes startupuri media din
+        Moldova. Am transmis mii de ore de video, am intervievat personalități
+        importante din politică și showbiz și am facilitat parteneriate.
+
+# Every education entry in cv.json is shown; these only translate them.
+education:
+  - institution: City, University of London
+    ro:
+      area: Jurnalism de afaceri și financiar
+      studyType: master comun
+  - institution: Aarhus University
+    ro:
+      institution: Universitatea din Aarhus
+      area: Jurnalism, media și globalizare
+      studyType: master comun
+  - institution: Moldova State University
+    start: "2015"
+    ro:
+      institution: Universitatea de Stat din Moldova
+      area: Filosofii contemporane
+      studyType: master
+  - institution: Moldova State University
+    start: "2012"
+    ro:
+      institution: Universitatea de Stat din Moldova
+      area: Filosofie
+      studyType: licență
+
+# Publisher names from cv.json; each links to its bylines on nicu.md.
+bylines:
+  - Global Witness
+  - BBC News
+  - New Statesman
+  - VICE
+  - City Monitor / CityMetric
+  - Investment Monitor
+  - Energy Monitor
+  - Press Gazette
+  - Zoopla
+  - London Student
+  - RISE Moldova
+  - Transitions
+
+# Names from cv.json's projects or volunteer sections, or a name and URL.
+projects:
+  - OpenLobbying
+  - Plebiscit.md
+  - Augmenta
+  - OpenMoney.md
+  - Ra11y
+  - name: dataproofr
+    url: https://github.com/dataproofer/dataproofr
+  - name: Privesc.Eu
+    url: https://www.privesc.eu/
+  - name: Curaj.TV
+    url: http://curaj.tv/
+  - name: KOMETA
+    url: https://www.facebook.com/kometa.news
+
+skills:
+  - R
+  - Python
+  - SQL
+  - JavaScript + Svelte
+  - AI/LLMs
+  - QGIS
+  - Excel/Sheets
+  - Datawrapper/Flourish
+  - Adobe CC
+  - AWS
