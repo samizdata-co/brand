@@ -67,7 +67,10 @@ ro:
     Fluent: avansat
     Intermediate: intermediar
 
-# Roles in the order shown. `start` picks between roles at the same employer.
+# The CV shows the same roles as nicu.md: those with "featured": true in
+# cv.json, newest first. This list only adds links, display names and the
+# Romanian text; `start` picks between roles at the same employer. A
+# featured role needs a `ro` summary here, or the Romanian build stops.
 work:
   - name: SAMIZDATA
     links:
@@ -224,7 +227,7 @@ work:
         Moldova. Am transmis mii de ore de video, am intervievat personalități
         importante din politică și showbiz și am facilitat parteneriate.
 
-# Every education entry in cv.json is shown; these only translate them.
+# Education marked featured in cv.json is shown; these only translate it.
 education:
   - institution: City, University of London
     ro:
@@ -265,7 +268,6 @@ bylines:
 
 # Names from cv.json's projects or volunteer sections, or a name and URL.
 projects:
-  - OpenLobbying
   - Plebiscit.md
   - Augmenta
   - OpenMoney.md

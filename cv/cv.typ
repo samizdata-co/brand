@@ -83,11 +83,32 @@
   out + rest
 }
 
-#let find-work(item) = {
+// The entries nicu.md shows: those marked featured, newest start first, and
+// for the same start the current one first, then the later end.
+#let featured(entries) = (
+  entries
+    .filter(e => e.at("featured", default: false) == true)
+    .sorted(key: e => e.startDate + "|" + if e.endDate in (none, "") { "9999" } else { e.endDate })
+    .rev()
+)
+
+// Every cv.yml role must match exactly one role in cv.json, to catch typos.
+#for item in conf.work {
   let start = str(item.at("start", default: ""))
   let found = data.work.filter(w => w.name == item.name and w.startDate.starts-with(start))
   if found.len() != 1 { panic("cv.yml role \"" + item.name + "\" matches " + str(found.len()) + " roles in cv.json") }
-  found.first()
+}
+
+// A role's links, display name and Romanian text from cv.yml, if any.
+#let work-extra(role) = {
+  let found = conf.work.filter(item => (
+    item.name == role.name and role.startDate.starts-with(str(item.at("start", default: "")))
+  ))
+  let extra = if found.len() > 0 { found.first() } else { none }
+  if lang != "en" and (extra == none or "summary" not in extra.at("ro", default: (:))) {
+    panic("cv.json role \"" + role.name + "\" (" + role.startDate + ") has no " + lang + " summary in cv.yml")
+  }
+  extra
 }
 
 #let education-extra(entry) = {
@@ -117,7 +138,7 @@
   font: display, weight: 700, size: size, tracking: 0.12em, fill: fill, upper(content),
 )
 
-#let section(title) = block(above: 26pt, below: 16pt, sticky: true, grid(
+#let section(title) = block(above: 30pt, below: 18pt, sticky: true, grid(
   columns: (auto, 1fr),
   column-gutter: 10pt,
   align: horizon,
@@ -129,7 +150,7 @@
 #let gap = 4.5mm
 
 // An entry: favicon tile, then name and position, a dates line, the summary.
-#let entry(url, name, position, start, end, where, summary: none, stacked: false) = block(below: 15pt, grid(
+#let entry(url, name, position, start, end, where, summary: none, stacked: false) = block(below: 19pt, grid(
   columns: (tile-size, 1fr),
   column-gutter: gap,
   box(width: tile-size, height: tile-size, fill: colour.tile, inset: 0.8mm, favicon(url, 100%)),
@@ -156,7 +177,8 @@
   },
 ))
 
-#let dotted(items) = items.map(i => box(i)).join(text(fill: colour.accent)[ #sym.dot.c ])
+// Separators never start a line: a no-break space ties each dot to the item before it.
+#let dotted(items) = items.map(i => box(i)).join(text(fill: colour.accent)[~#sym.dot.c ])
 
 #let side-block(title, content) = block(breakable: false, {
   block(below: 9pt, data-label(title, size: 7.4pt, fill: colour.accent))
@@ -168,12 +190,12 @@
 #let basics = data.basics
 #set document(title: basics.name + " — CV", author: basics.name)
 #set text(font: body, size: 9pt, fill: colour.muted, lang: lang, hyphenate: false, fallback: false)
-#set par(leading: 0.72em, spacing: 1em, justify: false)
+#set par(leading: 0.78em, spacing: 1em, justify: false)
 #show link: it => underline(offset: 1.8pt, stroke: 0.5pt + colour.accent, text(fill: colour.accent, weight: 500, it))
 
 #set page(
   paper: "a4",
-  margin: (top: 19mm, bottom: 19mm, x: 20mm),
+  margin: (top: 22mm, bottom: 20mm, x: 22mm),
   fill: colour.surface,
 )
 
@@ -204,8 +226,9 @@
 )
 
 #section(label.experience)
-#for item in conf.work {
-  let role = find-work(item)
+#for role in featured(data.work) {
+  let item = work-extra(role)
+  let item = if item == none { (:) } else { item }
   let links = if lang == "en" { item.at("links", default: (:)) } else {
     item.at("ro", default: (:)).at("links", default: (:))
   }
@@ -221,7 +244,7 @@
 }
 
 #section(label.education)
-#grid(columns: (1fr, 1fr), column-gutter: 9mm, row-gutter: 15pt, ..data.education.map(school => {
+#grid(columns: (1fr, 1fr), column-gutter: 9mm, row-gutter: 19pt, ..featured(data.education).map(school => {
   let extra = education-extra(school)
   entry(
     school.url,
@@ -234,7 +257,7 @@
   )
 }))
 
-#block(above: 22pt, below: 18pt, line(length: 100%, stroke: 0.6pt + colour.rule))
+#block(above: 26pt, below: 20pt, line(length: 100%, stroke: 0.6pt + colour.rule))
 #let languages = {
   set par(spacing: 7pt)
   for l in data.languages [
@@ -249,15 +272,9 @@
   side-block(label.bylines, dotted(conf.bylines.map(p => link(byline-url(p), p)))),
   side-block(label.projects, dotted(conf.projects.map(project).map(p => link(p.url, p.name)))),
   side-block(label.skills, dotted(conf.skills)),
-  grid.cell(colspan: 2, side-block(label.certificates, grid(
-    columns: (1fr, 1fr),
-    column-gutter: 9mm,
-    row-gutter: 9pt,
-    ..data.certificates.map(c => {
-      link(c.url, c.name)
-      linebreak()
-      text(size: 7.6pt, c.issuer)
-    }),
-  ))),
+  grid.cell(colspan: 2, side-block(label.certificates, dotted(data.certificates.map(c => {
+    link(c.url, c.name)
+    text(size: 7.6pt)[ (#c.issuer)]
+  })))),
   side-block(label.languages, languages),
 )
