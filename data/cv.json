@@ -6,7 +6,7 @@
     "email": "website@nicu.md",
     "phone": "+44 7784751562",
     "url": "https://nicu.md/",
-    "summary": "Nicu Calcea is a journalist with 16 years of experience in media, specialising in investigative data reporting. Currently based in London.",
+    "summary": "Nicu Calcea is a journalist with {years} years of experience in media, specialising in investigative data reporting. Currently based in London.",
     "location": {
       "address": "",
       "postalCode": "",

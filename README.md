@@ -150,6 +150,8 @@ A wordmark is the mark paired with uppercase `SAMIZDATA` in Space Grotesk 900. I
 
 [`data/cv.json`](data/cv.json) is the only copy of the [JSON Resume](https://jsonresume.org/schema)-style portfolio data used by samizdata.co, nicu.md and the [CV](cv/). Edit it here, never in a site. Each site copies it into a git-ignored path at the start of `dev`, `check` and `build` (`website/src/portfolio/cv.json`, `nicu.md/src/data/cv.json`): locally from the sibling `brand` checkout, in CI from a checkout of this repository. Override the location with `SAMIZDATA_BRAND_DIR`.
 
+`basics.summary` says `{years} years of experience`: a site that shows it replaces `{years}` with the full years since the earliest `work[].startDate` (nicu.md does this in `src/lib/server/cv.ts` and `Hero.svelte`).
+
 Images referenced by `img` stay in the site that shows them (`website/src/portfolio/img/` and `website/src/assets/shared/`).
 
 Changes here don't redeploy the sites by themselves: after pushing, run each site's deploy workflow (`gh workflow run deploy.yml -R samizdata-co/samizdata` and `-R nicucalcea/nicucalcea`).
